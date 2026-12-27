@@ -2,6 +2,9 @@
 title: Moisej Plistiev
 ---
 
+<img src="files/photo.jpg" alt="Moisej Plistiev" width="180" height="213"
+     style="float: right; max-width: 35%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 4px;">
+
 # Moisej Plistiev
 
 moisej.plistiev [at] gmail [dot] com ·
